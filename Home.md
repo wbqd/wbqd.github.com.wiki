@@ -1,1 +1,1 @@
-Welcome to the wbqd.github.com wiki!
+지금은 항목이 몇 개 없으니 왼쪽의 메뉴를 참고해서 해당 항목을 찾아 가시면 됩니다.
