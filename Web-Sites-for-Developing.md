@@ -2,3 +2,5 @@
  - `!#` `&&` 등 구글에서 검색할 수 없는 특수 문자를 검색해주는 검색 엔진
 - [http://forum.xda-developers.com/showthread.php?t=2528952](http://forum.xda-developers.com/showthread.php?t=2528952)
  - Genymotion Virtual Device에서 Google Play를 설치하고 ARM으로 컴파일된 앱 실행 가능하게 해주는 플러그인
+- [http://www.checkmyports.net/](http://www.checkmyports.net/)
+ - 열려 있는 Port 확인 웹사이트
